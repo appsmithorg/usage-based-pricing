@@ -67,6 +67,10 @@
     {
       "name": "PayPal",
       "url": "https://www.paypal.com/"
+    },
+    {
+      "name": "Credyt",
+      "url": "https://credyt.ai/"
     }
   ]
 }
